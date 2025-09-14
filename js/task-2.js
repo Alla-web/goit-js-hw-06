@@ -17,7 +17,7 @@ class Storage {
     const indexOfDeletedItem = this.#items.indexOf(itemToRemove);
 
     if (indexOfDeletedItem !== -1) {
-      this.#items.splice(this.#items[indexOfDeletedItem], 1);
+      this.#items.splice(indexOfDeletedItem, 1);
     }
     return this.#items;
   }
